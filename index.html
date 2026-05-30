@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Metadata -->
+  <title>Rachana Bashyal | Healthcare Executive & Chief Operating Officer</title>
+  <meta name="description" content="Professional portfolio of Rachana Bashyal, Chief Operating Officer at Kafal Care. Specializing in healthcare management, operational excellence, and preventive care delivery in Kathmandu, Nepal.">
+  <meta name="keywords" content="Rachana Bashyal, Kafal Care, Chief Operating Officer, Healthcare Executive, Healthcare Management, Kathmandu, Nepal, B.Pharm, Crystal Diagnostic">
+  <meta name="author" content="Rachana Bashyal">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rachana Bashyal | Healthcare Executive & COO">
+  <meta property="og:description" content="Dedicated to operational excellence, preventive care innovation, and elevating healthcare leadership in Nepal.">
+  <meta property="og:url" content="https://rachanabashyal.com">
+
+  <!-- Tailwind CSS Play CDN (v3) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#F4F7FA',
+              100: '#E6EEF5',
+              200: '#CDDFED',
+              300: '#A4C3DC',
+              400: '#75A1C7',
+              500: '#5283B1',
+              600: '#3F6895',
+              700: '#335378',
+              800: '#1D3B5C', /* Deep Trust Navy */
+              900: '#0F253C',
+              950: '#0A1827',
+            },
+            teal: {
+              50: '#F0FDFA',
+              100: '#CCFBF1',
+              200: '#99F6E4',
+              300: '#5EEAD4',
+              400: '#2DD4BF',
+              500: '#14B8A6', /* Soft Emerald Green / Teal */
+              600: '#0D9488',
+              700: '#0F766E',
+              800: '#115E59',
+              900: '#134E4A',
+            },
+            slate: {
+              850: '#1E293B',
+              900: '#0F172A',
+            },
+            charcoal: '#1A1A1A',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons for Premium UI Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="relative selection:bg-teal-100 selection:text-teal-900 bg-[#FAFAFA] text-charcoal">
+
+  <!-- Decorative Background Glows -->
+  <div class="absolute top-0 left-1/4 w-[40rem] h-[40rem] bg-gradient-to-tr from-navy-100/30 to-teal-100/30 rounded-full blur-[120px] pointer-events-none -z-10 animate-pulse-soft"></div>
+  <div class="absolute top-[120vh] right-1/4 w-[35rem] h-[35rem] bg-gradient-to-br from-teal-50/20 to-navy-50/40 rounded-full blur-[100px] pointer-events-none -z-10"></div>
+  <div class="absolute bottom-1/4 left-10 w-[30rem] h-[30rem] bg-navy-50/30 rounded-full blur-[90px] pointer-events-none -z-10"></div>
+
+  <!-- Header Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="group flex items-center gap-3 focus:outline-none" aria-label="Rachana Bashyal Portfolio Home">
+        <span class="w-10 h-10 rounded-xl bg-navy-800 flex items-center justify-center text-white font-heading font-bold text-lg shadow-md shadow-navy-800/10 group-hover:bg-teal-600 transition-colors duration-300">
+          RB
+        </span>
+        <span class="font-heading font-bold text-lg tracking-tight text-navy-800 group-hover:text-teal-600 transition-colors duration-300">
+          Rachana Bashyal
+        </span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 lg:gap-10">
+        <a href="#about" class="font-medium text-sm text-slate-600 hover:text-navy-800 link-underline transition-colors py-1">About</a>
+        <a href="#skills" class="font-medium text-sm text-slate-600 hover:text-navy-800 link-underline transition-colors py-1">Expertise</a>
+        <a href="#experience" class="font-medium text-sm text-slate-600 hover:text-navy-800 link-underline transition-colors py-1">Experience</a>
+        <a href="#education" class="font-medium text-sm text-slate-600 hover:text-navy-800 link-underline transition-colors py-1">Education</a>
+        <a href="#contact" class="px-5 py-2.5 rounded-full bg-navy-800 text-white font-medium text-sm hover:bg-teal-600 hover:shadow-lg hover:shadow-teal-500/10 transition-all duration-300 transform hover:-translate-y-0.5">
+          Get in Touch
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-navy-800 hover:text-teal-600 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Overlay (Dropdown) -->
+    <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 right-0 bg-[#FAFAFA] border-b border-slate-200 px-6 py-6 shadow-xl transition-all duration-300">
+      <div class="flex flex-col gap-5">
+        <a href="#about" class="mobile-nav-link font-medium text-base text-slate-700 hover:text-navy-800 py-1">About</a>
+        <a href="#skills" class="mobile-nav-link font-medium text-base text-slate-700 hover:text-navy-800 py-1">Expertise</a>
+        <a href="#experience" class="mobile-nav-link font-medium text-base text-slate-700 hover:text-navy-800 py-1">Experience</a>
+        <a href="#education" class="mobile-nav-link font-medium text-base text-slate-700 hover:text-navy-800 py-1">Education</a>
+        <a href="#contact" class="mobile-nav-link w-full py-3 text-center rounded-xl bg-navy-800 text-white font-medium text-base hover:bg-teal-600 transition-colors">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center pt-24 pb-16 md:py-24 relative overflow-hidden bg-dots">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      
+      <!-- Headline Copy -->
+      <div class="lg:col-span-7 flex flex-col justify-center text-left">
+        <!-- Subtitle pill -->
+        <div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-navy-50 border border-navy-100 text-navy-800 font-semibold text-xs uppercase tracking-wider mb-6 animate-pulse-soft">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-teal-500"></i>
+          Healthcare Leadership & Operations
+        </div>
+        
+        <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-navy-800 leading-[1.15] mb-6">
+          Transforming Healthcare Operations & <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-navy-700">Patient-Centric</span> Solutions
+        </h1>
+        
+        <p class="text-slate-600 text-lg sm:text-xl font-normal leading-relaxed mb-10 max-w-xl">
+          Chief Operating Officer at <span class="font-semibold text-navy-900">Kafal Care</span> | Dedicated to operational excellence, preventive care innovation, and elevating healthcare leadership in Nepal.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#experience" class="px-7 py-4 rounded-full bg-navy-800 text-white font-semibold text-base hover:bg-navy-950 shadow-lg shadow-navy-950/15 hover:shadow-xl hover:shadow-navy-950/20 hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2">
+            View Experience
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#contact" class="px-7 py-4 rounded-full bg-white border border-slate-200 text-slate-700 font-semibold text-base hover:bg-slate-50 hover:text-navy-800 hover:-translate-y-0.5 transition-all duration-300">
+            Get in Touch
+          </a>
+        </div>
+
+        <!-- Quick Facts Banner -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6 pt-12 mt-12 border-t border-slate-200/80">
+          <div>
+            <div class="text-2xl font-bold font-heading text-navy-800">COO</div>
+            <div class="text-xs text-slate-500 font-medium uppercase tracking-wider mt-1">Kafal Care Nepal</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold font-heading text-navy-800">B.Pharm</div>
+            <div class="text-xs text-slate-500 font-medium uppercase tracking-wider mt-1">Sikkim University</div>
+          </div>
+          <div class="col-span-2 md:col-span-1">
+            <div class="text-2xl font-bold font-heading text-navy-800">Kathmandu</div>
+            <div class="text-xs text-slate-500 font-medium uppercase tracking-wider mt-1">Operational Base</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Graphics (Executive Headshot & Interactive Elements) -->
+      <div class="lg:col-span-5 flex justify-center items-center relative">
+        <!-- Main Portrait Image Frame -->
+        <div class="relative w-full max-w-[360px] aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl shadow-slate-300/60 border border-slate-100 group animate-float z-10">
+          <img src="./rachana bashyal.jpg" alt="Rachana Bashyal - Healthcare Executive & COO" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+          <!-- Subtle Gradient Overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-950/20 via-transparent to-transparent opacity-60 pointer-events-none"></div>
+        </div>
+
+        <!-- Decorative Background Mesh & Blobs -->
+        <div class="absolute -right-6 -bottom-6 w-48 h-48 bg-[radial-gradient(#e2e8f0_1.5px,transparent_1.5px)] [background-size:16px_16px] -z-10 opacity-70"></div>
+        <div class="absolute -left-8 -top-8 w-44 h-44 bg-teal-100/30 rounded-full blur-2xl -z-10"></div>
+
+        <!-- Floating Glassmorphism Position Card (Top Right) -->
+        <div class="absolute -top-4 -right-4 bg-white/95 backdrop-blur-md border border-slate-100/80 px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 z-20 transition-transform duration-300 hover:scale-105">
+          <span class="w-8.5 h-8.5 rounded-full bg-teal-50 flex items-center justify-center text-teal-600">
+            <i data-lucide="activity" class="w-4.5 h-4.5"></i>
+          </span>
+          <div>
+            <div class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider">Position</div>
+            <div class="text-xs font-bold text-navy-800">Chief Operating Officer</div>
+          </div>
+        </div>
+
+        <!-- Floating Glassmorphism Expertise Card (Bottom Left) -->
+        <div class="absolute -bottom-4 -left-4 bg-white/95 backdrop-blur-md border border-slate-100/80 px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 z-20 transition-transform duration-300 hover:scale-105">
+          <span class="w-8.5 h-8.5 rounded-full bg-navy-50 flex items-center justify-center text-navy-800">
+            <i data-lucide="shield-check" class="w-4.5 h-4.5"></i>
+          </span>
+          <div>
+            <div class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider">Focus</div>
+            <div class="text-xs font-bold text-teal-600">Operational Excellence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 md:py-32 bg-white reveal">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Sticky Subheading Side -->
+        <div class="lg:col-span-4 lg:sticky lg:top-28">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-100 text-teal-700 font-semibold text-xs uppercase tracking-wider mb-4">
+            Executive Summary
+          </div>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-800 leading-tight">
+            About Me
+          </h2>
+          <div class="w-12 h-1 bg-teal-500 mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Description Paragraph & Accomplishment Highlights -->
+        <div class="lg:col-span-8">
+          <p class="text-slate-700 text-lg sm:text-xl font-normal leading-relaxed mb-8">
+            As a healthcare executive with a strong foundation in Pharmacy (B.Pharm, Sikkim University), my career is defined by driving advancements in patient care and operational efficiency. Currently leading operations at <strong class="text-navy-800">Kafal Care</strong>, I focus on enhancing the efficiency, quality, and accessibility of in-home healthcare and preventive care.
+          </p>
+          <p class="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-12">
+            With a proven track record of operational leadership—including my previous role as Chief Operating Officer at <strong class="text-navy-800">Crystal Diagnostic</strong>—I am passionate about fostering innovative strategies to meet evolving patient needs, streamlining clinical processes, and implementing high-standard healthcare frameworks.
+          </p>
+
+          <!-- Core Values Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="p-6 rounded-2xl bg-[#FAFAFA] border border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-navy-50 flex items-center justify-center text-navy-800 mb-4">
+                <i data-lucide="shield" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-heading font-bold text-base text-navy-800 mb-2">Ethics & Quality</h3>
+              <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                Prioritizing patient safety, rigorous regulatory alignment, and premium standards in clinical operations.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#FAFAFA] border border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 mb-4">
+                <i data-lucide="trending-up" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-heading font-bold text-base text-navy-800 mb-2">Strategic Efficiency</h3>
+              <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                Deploying modern systems to optimize operational workflows, reduce resource waste, and scale healthcare models.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Expertise / Skills Section -->
+  <section id="skills" class="py-24 md:py-32 bg-[#FAFAFA] reveal">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 md:mb-20">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-navy-50 border border-navy-100 text-navy-800 font-semibold text-xs uppercase tracking-wider mb-4">
+          Key Capabilities
+        </div>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-800">
+          Core Expertise
+        </h2>
+        <p class="text-slate-500 text-base sm:text-lg mt-4">
+          A blend of medical background and operation management to guide strategic growth and deliver accessible services.
+        </p>
+      </div>
+
+      <!-- Skills Card Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        
+        <!-- Skill 1 -->
+        <div class="group p-8 rounded-3xl bg-white border border-slate-100 hover-card-trigger relative overflow-hidden">
+          <div class="absolute -right-6 -top-6 w-20 h-20 rounded-full bg-navy-50/50 group-hover:bg-navy-50 transition-colors duration-300"></div>
+          <div class="w-12 h-12 rounded-2xl bg-navy-50 flex items-center justify-center text-navy-800 mb-6 group-hover:bg-navy-800 group-hover:text-white transition-all duration-300">
+            <i data-lucide="award" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 mb-3">
+            Healthcare Leadership
+          </h3>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Steering organizations toward impactful patient care, mentoring clinical teams, and initiating strategic organizational growth.
+          </p>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="group p-8 rounded-3xl bg-white border border-slate-100 hover-card-trigger relative overflow-hidden">
+          <div class="absolute -right-6 -top-6 w-20 h-20 rounded-full bg-teal-50/50 group-hover:bg-teal-50 transition-colors duration-300"></div>
+          <div class="w-12 h-12 rounded-2xl bg-teal-50 flex items-center justify-center text-teal-600 mb-6 group-hover:bg-teal-500 group-hover:text-white transition-all duration-300">
+            <i data-lucide="clipboard-list" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 mb-3">
+            Healthcare Management
+          </h3>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Streamlining clinical operations, optimizing resource allocation, reducing bottlenecks, and maintaining rigorous quality standards.
+          </p>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="group p-8 rounded-3xl bg-white border border-slate-100 hover-card-trigger relative overflow-hidden">
+          <div class="absolute -right-6 -top-6 w-20 h-20 rounded-full bg-navy-50/50 group-hover:bg-navy-50 transition-colors duration-300"></div>
+          <div class="w-12 h-12 rounded-2xl bg-navy-50 flex items-center justify-center text-navy-800 mb-6 group-hover:bg-navy-800 group-hover:text-white transition-all duration-300">
+            <i data-lucide="sliders" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 mb-3">
+            Operational Excellence
+          </h3>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Implementing highly efficient workflows, designing performance metrics, scaling digital solutions, and scaling medical service delivery.
+          </p>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="group p-8 rounded-3xl bg-white border border-slate-100 hover-card-trigger relative overflow-hidden">
+          <div class="absolute -right-6 -top-6 w-20 h-20 rounded-full bg-teal-50/50 group-hover:bg-teal-50 transition-colors duration-300"></div>
+          <div class="w-12 h-12 rounded-2xl bg-teal-50 flex items-center justify-center text-teal-600 mb-6 group-hover:bg-teal-500 group-hover:text-white transition-all duration-300">
+            <i data-lucide="home" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 mb-3">
+            Preventive & In-Home Care
+          </h3>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Designing accessible, patient-centric solutions to deliver high-quality preventative diagnostics and medical aid at home.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Journey Timeline Section -->
+  <section id="experience" class="py-24 md:py-32 bg-white reveal">
+    <div class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-xl mx-auto mb-20">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-100 text-teal-700 font-semibold text-xs uppercase tracking-wider mb-4">
+          Milestones
+        </div>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-800">
+          Professional Journey
+        </h2>
+        <p class="text-slate-500 text-sm sm:text-base mt-3">
+          A trajectory of impact, scaling Operations and Diagnostics services in Kathmandu.
+        </p>
+      </div>
+
+      <!-- Vertical Timeline Wrapper -->
+      <div class="relative">
+        <!-- Vertical Central Line -->
+        <div class="timeline-line"></div>
+
+        <!-- Timeline Items -->
+        <div class="space-y-16 md:space-y-24">
+          
+          <!-- Item 1: Kafal Care -->
+          <div class="relative flex flex-col md:flex-row md:items-start group">
+            
+            <!-- Timeline Indicator Pin (Desktop center, mobile left) -->
+            <div class="absolute left-[16px] md:left-1/2 -translate-x-[7px] md:-translate-x-1/2 w-4 h-4 rounded-full bg-teal-500 border-4 border-white shadow shadow-teal-500/50 z-10 group-hover:scale-125 transition-transform duration-300"></div>
+
+            <!-- Left Box (Desktop Date/Location, empty on mobile) -->
+            <div class="w-full md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0">
+              <span class="inline-block px-3 py-1 rounded-full bg-teal-50 text-teal-600 font-semibold text-xs tracking-wide mb-2">
+                Dec 2024 – Present
+              </span>
+              <div class="flex items-center justify-start md:justify-end gap-1 text-slate-500 text-xs mt-1.5 font-medium">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-teal-500"></i>
+                Kathmandu, Bagmati, Nepal
+              </div>
+            </div>
+
+            <!-- Right Box (Company & Details Card) -->
+            <div class="w-full md:w-1/2 pl-10 md:pl-12 mt-4 md:mt-0">
+              <div class="p-6 rounded-2xl bg-[#FAFAFA] border border-slate-100/80 transition-all duration-300 group-hover:border-slate-200">
+                <h3 class="font-heading font-extrabold text-xl text-navy-800">
+                  Chief Operating Officer
+                </h3>
+                <a href="https://kafalcare.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-teal-600 font-semibold text-sm mt-1 hover:underline hover:text-teal-700" aria-label="Visit Kafal Care website in a new tab">
+                  Kafal Care
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed mt-4">
+                  Driving advancements in in-home healthcare services. Optimizing patient-centric solutions and aligning organizational strategy to transform preventive care delivery.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-100 text-slate-500 text-xs font-medium">In-Home Healthcare</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-100 text-slate-500 text-xs font-medium">Preventive Care</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-100 text-slate-500 text-xs font-medium">Operations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Crystal Diagnostic -->
+          <div class="relative flex flex-col md:flex-row md:items-start group">
+            
+            <!-- Timeline Indicator Pin -->
+            <div class="absolute left-[16px] md:left-1/2 -translate-x-[7px] md:-translate-x-1/2 w-4 h-4 rounded-full bg-navy-800 border-4 border-white shadow shadow-navy-800/50 z-10 group-hover:scale-125 transition-transform duration-300"></div>
+
+            <!-- Left Box (Desktop Date/Location, empty on mobile) -->
+            <div class="w-full md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0">
+              <span class="inline-block px-3 py-1 rounded-full bg-navy-50 text-navy-800 font-semibold text-xs tracking-wide mb-2">
+                May 2024 – Dec 2024
+              </span>
+              <div class="flex items-center justify-start md:justify-end gap-1 text-slate-500 text-xs mt-1.5 font-medium">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-navy-800"></i>
+                Kathmandu, Bagmati, Nepal
+              </div>
+            </div>
+
+            <!-- Right Box (Company & Details Card) -->
+            <div class="w-full md:w-1/2 pl-10 md:pl-12 mt-4 md:mt-0">
+              <div class="p-6 rounded-2xl bg-[#FAFAFA] border border-slate-100/80 transition-all duration-300 group-hover:border-slate-200">
+                <h3 class="font-heading font-extrabold text-xl text-navy-800">
+                  Chief Operating Officer
+                </h3>
+                <span class="block text-slate-500 font-semibold text-sm mt-1">
+                  Crystal Diagnostic
+                </span>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed mt-4">
+                  Oversaw operational management and strategic execution for high-standard diagnostic services. Streamlined operations to enhance diagnostic accuracy, reduce turnaround times, and maintain premium laboratory environments.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-100 text-slate-500 text-xs font-medium">Diagnostics</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-100 text-slate-500 text-xs font-medium">Clinical Workflows</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-100 text-slate-500 text-xs font-medium">Resource Scaling</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-24 md:py-32 bg-[#FAFAFA] reveal">
+    <div class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-navy-50 border border-navy-100 text-navy-800 font-semibold text-xs uppercase tracking-wider mb-4">
+          Academic Foundations
+        </div>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-800">
+          Education
+        </h2>
+      </div>
+
+      <!-- Education Card -->
+      <div class="max-w-2xl mx-auto bg-white border border-slate-100 rounded-3xl p-8 md:p-10 shadow-lg shadow-slate-100/50 hover-card-trigger relative overflow-hidden">
+        <div class="absolute -right-12 -top-12 w-32 h-32 rounded-full bg-navy-50/30"></div>
+        
+        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-6 relative z-10">
+          <div class="flex items-start gap-4">
+            <span class="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center text-teal-600 shrink-0">
+              <i data-lucide="graduation-cap" class="w-7 h-7"></i>
+            </span>
+            <div>
+              <h3 class="font-heading font-extrabold text-xl text-navy-800">
+                Bachelor of Pharmacy (B.Pharm)
+              </h3>
+              <p class="text-slate-600 font-medium text-base mt-1">
+                Sikkim University
+              </p>
+              <div class="flex items-center gap-1.5 text-slate-500 text-sm mt-2">
+                <i data-lucide="map-pin" class="w-4 h-4 text-teal-500"></i>
+                Gangtok, Sikkim
+              </div>
+            </div>
+          </div>
+          
+          <div class="sm:text-right shrink-0">
+            <span class="inline-block px-3 py-1 rounded-full bg-navy-800 text-white font-semibold text-xs tracking-wider uppercase">
+              Class of 2011
+            </span>
+          </div>
+        </div>
+
+        <p class="text-slate-500 text-sm leading-relaxed mt-6 pt-6 border-t border-slate-100">
+          A fundamental degree providing strong insights into clinical pharmacology, quality compliance, healthcare systems, and medical diagnostics—bridging professional clinical knowledge with advanced executive operations.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Footer Section -->
+  <section id="contact" class="py-24 md:py-32 bg-white relative reveal">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      
+      <!-- Left: Let's Connect Info -->
+      <div class="lg:col-span-5 flex flex-col justify-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-100 text-teal-700 font-semibold text-xs uppercase tracking-wider mb-4 self-start">
+          Get In Touch
+        </div>
+        
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-800 leading-tight mb-6">
+          Let's Connect
+        </h2>
+        
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-10">
+          For inquiries related to healthcare operations, consulting opportunities, or strategic leadership discussions, please feel free to reach out using the contact form, or connect through the details below.
+        </p>
+
+        <!-- Connection Channels -->
+        <div class="space-y-6">
+          
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/rachana-bashyal" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-4 p-4 rounded-2xl bg-[#FAFAFA] border border-slate-100 hover:border-slate-200 transition-all duration-300" aria-label="Visit Rachana Bashyal's LinkedIn profile in a new tab">
+            <span class="w-11 h-11 rounded-xl bg-navy-50 flex items-center justify-center text-navy-800 group-hover:bg-navy-800 group-hover:text-white transition-colors duration-300">
+              <i data-lucide="linkedin" class="w-5 h-5"></i>
+            </span>
+            <div>
+              <div class="text-xs text-slate-500 font-semibold">LinkedIn Profile</div>
+              <div class="text-sm font-bold text-navy-800 mt-0.5 group-hover:text-teal-600 transition-colors">
+                linkedin.com/in/rachana-bashyal
+              </div>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 ml-auto text-slate-400 group-hover:translate-x-1 transition-transform"></i>
+          </a>
+
+          <!-- Company -->
+          <a href="https://kafalcare.com" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-4 p-4 rounded-2xl bg-[#FAFAFA] border border-slate-100 hover:border-slate-200 transition-all duration-300" aria-label="Visit Kafal Care website in a new tab">
+            <span class="w-11 h-11 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 group-hover:bg-teal-500 group-hover:text-white transition-colors duration-300">
+              <i data-lucide="globe" class="w-5 h-5"></i>
+            </span>
+            <div>
+              <div class="text-xs text-slate-500 font-semibold">Company Website</div>
+              <div class="text-sm font-bold text-navy-800 mt-0.5 group-hover:text-teal-600 transition-colors">
+                kafalcare.com
+              </div>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 ml-auto text-slate-400 group-hover:translate-x-1 transition-transform"></i>
+          </a>
+
+          <!-- Personal Domain -->
+          <a href="https://rachanabashyal.com" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-4 p-4 rounded-2xl bg-[#FAFAFA] border border-slate-100 hover:border-slate-200 transition-all duration-300" aria-label="Visit Rachana Bashyal's personal website in a new tab">
+            <span class="w-11 h-11 rounded-xl bg-navy-50 flex items-center justify-center text-navy-800 group-hover:bg-navy-800 group-hover:text-white transition-colors duration-300">
+              <i data-lucide="user" class="w-5 h-5"></i>
+            </span>
+            <div>
+              <div class="text-xs text-slate-500 font-semibold">Personal Domain</div>
+              <div class="text-sm font-bold text-navy-800 mt-0.5 group-hover:text-teal-600 transition-colors">
+                rachanabashyal.com
+              </div>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 ml-auto text-slate-400 group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="lg:col-span-7 bg-[#FAFAFA] border border-slate-100 p-8 md:p-10 rounded-3xl shadow-xl shadow-slate-100/50">
+        <form id="contact-form" class="space-y-6" novalidate>
+          
+          <!-- Name Input -->
+          <div>
+            <label for="name" class="block text-slate-700 text-sm font-semibold mb-2">Name</label>
+            <input type="text" id="name" name="name" required class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all duration-200 text-sm" placeholder="Your Name">
+            <span id="name-error" class="hidden text-xs text-rose-500 mt-1">Please enter your name.</span>
+          </div>
+
+          <!-- Email Input -->
+          <div>
+            <label for="email" class="block text-slate-700 text-sm font-semibold mb-2">Email Address</label>
+            <input type="email" id="email" name="email" required class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all duration-200 text-sm" placeholder="you@example.com">
+            <span id="email-error" class="hidden text-xs text-rose-500 mt-1">Please enter a valid email address.</span>
+          </div>
+
+          <!-- Message Input -->
+          <div>
+            <label for="message" class="block text-slate-700 text-sm font-semibold mb-2">Message</label>
+            <textarea id="message" name="message" rows="5" required class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all duration-200 text-sm resize-none" placeholder="Your message here..."></textarea>
+            <span id="message-error" class="hidden text-xs text-rose-500 mt-1">Please write your message.</span>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="w-full py-4 rounded-xl bg-navy-800 hover:bg-navy-950 text-white font-bold text-base shadow-lg shadow-navy-800/10 hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 transform hover:-translate-y-0.5 cursor-pointer">
+            <span>Send Message</span>
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Small Footer -->
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 mt-24 pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left text-xs text-slate-500">
+      <p>© 2026 Rachana Bashyal. All Rights Reserved.</p>
+      <div class="flex items-center gap-6">
+        <a href="#about" class="hover:text-teal-600 transition-colors">About</a>
+        <a href="#skills" class="hover:text-teal-600 transition-colors">Expertise</a>
+        <a href="#experience" class="hover:text-teal-600 transition-colors">Experience</a>
+        <a href="#contact" class="hover:text-teal-600 transition-colors">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-[100] transform translate-y-24 opacity-0 transition-all duration-500 ease-out flex items-center gap-3 bg-white border border-slate-100 shadow-2xl p-4 rounded-2xl max-w-sm pointer-events-none">
+    <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 shrink-0">
+      <i data-lucide="check-circle" class="w-5 h-5"></i>
+    </div>
+    <div>
+      <h4 class="font-heading font-bold text-sm text-navy-800">Message Sent!</h4>
+      <p class="text-xs text-slate-500 mt-0.5">Thank you, Rachana will get back to you shortly.</p>
+    </div>
+  </div>
+
+  <!-- Smooth Scroll Script -->
+  <script src="./main.js"></script>
+</body>
+</html>
